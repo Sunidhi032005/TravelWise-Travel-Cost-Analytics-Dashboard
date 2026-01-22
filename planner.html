@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Travel Planner</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="box">
+<div class="header">
+  <h1>AI Student Travel Planner</h1>
+  <p>Plan smarter. Travel better.</p>
+</div>
+
+<h2 id="welcome"></h2>
+
+<input id="place" placeholder="Destination">
+<input id="budget" type="number" placeholder="Budget ₹">
+<input id="days" type="number" placeholder="Number of Days">
+
+<button onclick="generatePlan()">Generate AI Plan</button>
+
+<div id="loader">🤖 AI is creating your trip...</div>
+
+<div id="card">
+<img id="photo">
+</div>
+
+<div id="output"></div>
+
+<button onclick="downloadPDF()">Download Itinerary</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
